@@ -1,0 +1,268 @@
+=============================
+System Health Report - Wed Mar  4 14:53:13 CET 2026
+=============================
+
+System Information
+Hostname: bilel-linux
+Kernel Version: 6.17.0-14-generic
+OS Version:
+Distributor ID:	Ubuntu
+Description:	Ubuntu 25.10
+Release:	25.10
+Codename:	questing
+Uptime: up 1 hour, 56 minutes
+
+Top CPU Processes:
+    PID    PPID CMD                         %MEM %CPU
+   2578    2162 /usr/bin/gnome-shell         8.5  1.3
+  21234    2162 /usr/bin/ptyxis --gapplicat  5.2  0.6
+  21847    2578 gjs /usr/share/gnome-shell/  1.1  0.1
+      1       0 /usr/lib/systemd/systemd --  0.2  0.0
+  10402       1 /usr/lib/systemd/systemd-oo  0.1  0.0
+    923       1 @dbus-daemon --system --add  0.1  0.0
+  21343       1 /usr/libexec/fwupd/fwupd     0.8  0.0
+   2987    2697 /usr/libexec/ibus-extension  0.6  0.0
+  22142    2162 /usr/libexec/bluetooth/obex  0.3  0.0
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           5.3Gi       1.4Gi       720Mi        64Mi       3.4Gi       3.9Gi
+Swap:          4.0Gi       272Ki       4.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  2.1M  1.1G   1% /run
+/dev/vda2        97G   11G   82G  12% /
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   14K  243K   6% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+/dev/vda1       1.1G  6.6M  1.1G   1% /boot/efi
+tmpfs           2.7G  8.0K  2.7G   1% /tmp
+tmpfs           1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+tmpfs           539M  132K  539M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+
+Network Information:
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 3a:34:26:c8:9b:90 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.64.3/24 brd 192.168.64.255 scope global dynamic noprefixroute enp0s1
+       valid_lft 2184sec preferred_lft 2184sec
+    inet6 fd5f:c109:3c08:9fa0:3834:26ff:fec8:9b90/64 scope global dynamic noprefixroute 
+       valid_lft 2591953sec preferred_lft 604753sec
+    inet6 fe80::3834:26ff:fec8:9b90/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+
+Network Connectivity Test:
+Internet connection: OK
+
+Services Status:
+inactive
+inactive
+=============================
+System Health Report - Wed Mar  4 15:00:16 CET 2026
+=============================
+
+DATE System Information
+Hostname: bilel-linux
+Kernel Version: 6.17.0-14-generic
+OS Version:
+Distributor ID:	Ubuntu
+Description:	Ubuntu 25.10
+Release:	25.10
+Codename:	questing
+Uptime: up 2 hours, 3 minutes
+
+Top CPU Processes:
+    PID    PPID CMD                         %MEM %CPU
+   2578    2162 /usr/bin/gnome-shell         8.5  1.5
+  21234    2162 /usr/bin/ptyxis --gapplicat  5.6  0.8
+  22520    2994 /usr/libexec/localsearch-ex  0.5  0.4
+  21847    2578 gjs /usr/share/gnome-shell/  1.1  0.1
+      1       0 /usr/lib/systemd/systemd --  0.2  0.0
+  10402       1 /usr/lib/systemd/systemd-oo  0.1  0.0
+  22342       2 [kworker/u16:0-ext4-rsv-con  0.0  0.0
+  21945       2 [kworker/u16:3-ext4-rsv-con  0.0  0.0
+    923       1 @dbus-daemon --system --add  0.1  0.0
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           5.3Gi       1.4Gi       661Mi        64Mi       3.5Gi       3.9Gi
+Swap:          4.0Gi       272Ki       4.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  2.1M  1.1G   1% /run
+/dev/vda2        97G   11G   82G  12% /
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   14K  243K   6% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+/dev/vda1       1.1G  6.6M  1.1G   1% /boot/efi
+tmpfs           2.7G  8.0K  2.7G   1% /tmp
+tmpfs           1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+tmpfs           539M  128K  539M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+
+Network Information:
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 3a:34:26:c8:9b:90 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.64.3/24 brd 192.168.64.255 scope global dynamic noprefixroute enp0s1
+       valid_lft 3562sec preferred_lft 3562sec
+    inet6 fd5f:c109:3c08:9fa0:3834:26ff:fec8:9b90/64 scope global dynamic noprefixroute 
+       valid_lft 2591961sec preferred_lft 604761sec
+    inet6 fe80::3834:26ff:fec8:9b90/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+
+Network Connectivity Test:
+Internet connection: OK
+
+Services Status:
+inactive
+inactive
+=============================
+System Health Report - Wed Mar  4 15:05:40 CET 2026
+=============================
+
+Wed Mar  4 15:05:40 CET 2026 System Information
+Hostname: bilel-linux
+Kernel Version: 6.17.0-14-generic
+OS Version:
+Distributor ID:	Ubuntu
+Description:	Ubuntu 25.10
+Release:	25.10
+Codename:	questing
+Uptime: up 2 hours, 9 minutes
+
+Top CPU Processes:
+    PID    PPID CMD                         %MEM %CPU
+   2578    2162 /usr/bin/gnome-shell         8.5  1.5
+  21234    2162 /usr/bin/ptyxis --gapplicat  5.6  0.9
+  22621    2994 /usr/libexec/localsearch-ex  0.5  0.6
+      1       0 /usr/lib/systemd/systemd --  0.2  0.0
+  21847    2578 gjs /usr/share/gnome-shell/  1.1  0.0
+  10402       1 /usr/lib/systemd/systemd-oo  0.1  0.0
+    923       1 @dbus-daemon --system --add  0.1  0.0
+  21945       2 [kworker/u16:3-events_unbou  0.0  0.0
+   1980       1 /usr/sbin/spice-vdagentd -x  0.1  0.0
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           5.3Gi       1.4Gi       663Mi        64Mi       3.5Gi       3.9Gi
+Swap:          4.0Gi       272Ki       4.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  2.1M  1.1G   1% /run
+/dev/vda2        97G   11G   82G  12% /
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   14K  243K   6% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+/dev/vda1       1.1G  6.6M  1.1G   1% /boot/efi
+tmpfs           2.7G  8.0K  2.7G   1% /tmp
+tmpfs           1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+tmpfs           539M  128K  539M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+
+Network Information:
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 3a:34:26:c8:9b:90 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.64.3/24 brd 192.168.64.255 scope global dynamic noprefixroute enp0s1
+       valid_lft 3238sec preferred_lft 3238sec
+    inet6 fd5f:c109:3c08:9fa0:3834:26ff:fec8:9b90/64 scope global dynamic noprefixroute 
+       valid_lft 2591936sec preferred_lft 604736sec
+    inet6 fe80::3834:26ff:fec8:9b90/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+
+Network Connectivity Test:
+Internet connection: OK
+
+Services Status:
+inactive
+inactive
+=============================
+System Health Report - Wed Mar  4 15:13:13 CET 2026
+=============================
+
+Wed Mar  4 15:13:13 CET 2026 System Information
+Hostname: bilel-linux
+Kernel Version: 6.17.0-14-generic
+OS Version:
+Distributor ID:	Ubuntu
+Description:	Ubuntu 25.10
+Release:	25.10
+Codename:	questing
+Uptime: up 2 hours, 16 minutes
+
+Wed Mar  4 15:13:13 CET 2026 Top CPU Processes:
+    PID    PPID CMD                         %MEM %CPU
+   2578    2162 /usr/bin/gnome-shell         8.5  1.5
+  21234    2162 /usr/bin/ptyxis --gapplicat  5.6  1.0
+  22734    2994 /usr/libexec/localsearch-ex  0.5  0.4
+  10402       1 /usr/lib/systemd/systemd-oo  0.1  0.0
+      1       0 /usr/lib/systemd/systemd --  0.2  0.0
+  21847    2578 gjs /usr/share/gnome-shell/  1.1  0.0
+    923       1 @dbus-daemon --system --add  0.1  0.0
+   1980       1 /usr/sbin/spice-vdagentd -x  0.1  0.0
+   2987    2697 /usr/libexec/ibus-extension  0.6  0.0
+
+Wed Mar  4 15:13:13 CET 2026 Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           5.3Gi       1.4Gi       662Mi        64Mi       3.5Gi       3.9Gi
+Swap:          4.0Gi       272Ki       4.0Gi
+
+Wed Mar  4 15:13:13 CET 2026 Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  2.1M  1.1G   1% /run
+/dev/vda2        97G   11G   82G  12% /
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   14K  243K   6% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+/dev/vda1       1.1G  6.6M  1.1G   1% /boot/efi
+tmpfs           2.7G  8.0K  2.7G   1% /tmp
+tmpfs           1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+tmpfs           539M  128K  539M   1% /run/user/1000
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+
+Wed Mar  4 15:13:13 CET 2026 Network Information:
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 3a:34:26:c8:9b:90 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.64.3/24 brd 192.168.64.255 scope global dynamic noprefixroute enp0s1
+       valid_lft 2785sec preferred_lft 2785sec
+    inet6 fd5f:c109:3c08:9fa0:3834:26ff:fec8:9b90/64 scope global dynamic noprefixroute 
+       valid_lft 2591985sec preferred_lft 604785sec
+    inet6 fe80::3834:26ff:fec8:9b90/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+
+Wed Mar  4 15:13:13 CET 2026 Network Connectivity Test:
+Internet connection: OK
+
+Wed Mar  4 15:13:13 CET 2026 Services Status:
+inactive
+inactive
